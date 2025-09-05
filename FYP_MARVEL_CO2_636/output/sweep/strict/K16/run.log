@@ -1,0 +1,65 @@
+Transitions: 20641, Levels in ref-CC: 6318
+Beats usable: 16  (unmatched 0, outside-CC 0)
+Reference level id = 114, q = (0, 0, 0, 0, 0, 1, 'e')
+init χ²_red = 6694328364.543047
+iter 01: χ²_red = 4174747.163248
+iter 02: χ²_red = 370406.313105
+iter 03: χ²_red = 52102.680432
+iter 04: χ²_red = 3733.460961
+iter 05: χ²_red = 294162.438066
+iter 06: χ²_red = 2164742.202626
+iter 07: χ²_red = 6961.722219
+iter 08: χ²_red = 7331.565060
+iter 09: χ²_red = 971.361653
+iter 10: χ²_red = 18416.579295
+iter 11: χ²_red = 5602.205330
+iter 12: χ²_red = 1288.600244
+iter 13: χ²_red = 1000245.692101
+iter 14: χ²_red = 694.627670
+iter 15: χ²_red = 160221.022025
+iter 16: χ²_red = 982209.106275
+iter 17: χ²_red = 421.670288
+iter 18: χ²_red = 99.186101
+iter 19: χ²_red = 116.587623
+iter 20: χ²_red = 185.481556
+iter 21: χ²_red = 7304.765175
+iter 22: χ²_red = 123246.927870
+iter 23: χ²_red = 235.231884
+iter 24: χ²_red = 94.639483
+iter 25: χ²_red = 263.078658
+iter 26: χ²_red = 97.071653
+iter 27: χ²_red = 114.589911
+iter 28: χ²_red = 102.558418
+iter 29: χ²_red = 147197.254092
+iter 30: χ²_red = 149.037785
+iter 31: χ²_red = 303.456628
+iter 32: χ²_red = 104.415136
+iter 33: χ²_red = 867.511150
+iter 34: χ²_red = 97.718153
+iter 35: χ²_red = 114.559657
+iter 36: χ²_red = 137832.911260
+iter 37: χ²_red = 102.395592
+iter 38: χ²_red = 167.802391
+iter 39: χ²_red = 983.602382
+iter 40: χ²_red = 137.435153
+iter 41: χ²_red = 123.147966
+iter 42: χ²_red = 106.278244
+iter 43: χ²_red = 111645.033981
+iter 44: χ²_red = 99.160854
+iter 45: χ²_red = 121.612885
+iter 46: χ²_red = 95.002746
+iter 47: χ²_red = 153.837429
+iter 48: χ²_red = 92.101612
+iter 49: χ²_red = 92.910309
+iter 50: χ²_red = 69574.455834
+best-of: iter 48 with χ²_red = 92.101612
+✓ energies -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/sweep/strict/K16/636_transitions_network_raw_strict_k16_energies_marvel1_beats.csv
+✓ reweighted transitions -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/sweep/strict/K16/636_transitions_network_raw_strict_k16_network_reweighted.txt
+✓ reweighted beats -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/sweep/strict/K16/636_transitions_network_raw_strict_k16_beats_reweighted.txt
+
+---- MARVEL-1 strict + beats summary ----
+transitions = 20641, beats = 16, levels = 6318, dof = 14340
+final χ²_red = 92.102  (target ≈ 1)
+uncertainty medians (cm^-1): e1_95 = 8.000e-04, e2_95 = 7.678e-03
+Reference energy fixed to 0 by construction.
+------------------------------------------

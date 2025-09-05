@@ -1,0 +1,44 @@
+Levels: 6318, Transitions (unique): 13993
+Reference level id = 114, q = (0, 0, 0, 0, 0, 1, 'e')
+✅ worst-offender: dropped 13807/13993 rows (zcut=30.0, max|z|=4911163.7)
+  - drop[    0] |z|= 59.6  Δ=+4.174e-01  ν=13727.745000  σ=7.000e-03  tag=00tapetele  (u=0, v=1)
+  - drop[    1] |z|= 57.1  Δ=+3.998e-01  ν=13729.026000  σ=7.000e-03  tag=00tapetele  (u=2, v=3)
+  - drop[    3] |z|= 40.2  Δ=+5.629e-01  ν=13731.226000  σ=1.400e-02  tag=00tapetele  (u=6, v=7)
+  - drop[    4] |z|= 63.5  Δ=+4.445e-01  ν=13732.118000  σ=7.000e-03  tag=00tapetele  (u=8, v=9)
+  - drop[    5] |z|= 55.3  Δ=+3.874e-01  ν=13732.895000  σ=7.000e-03  tag=00tapetele  (u=10, v=11)
+  - drop[    6] |z|= 38.2  Δ=+2.673e-01  ν=13733.549000  σ=7.000e-03  tag=00tapetele  (u=12, v=13)
+  - drop[    7] |z|= 50.4  Δ=+3.526e-01  ν=13734.078000  σ=7.000e-03  tag=00tapetele  (u=14, v=15)
+  - drop[    8] |z|= 57.8  Δ=+4.045e-01  ν=13734.480000  σ=7.000e-03  tag=00tapetele  (u=16, v=17)
+  - drop[    9] |z|=110.7  Δ=+7.751e-01  ν=13734.917000  σ=7.000e-03  tag=00tapetele  (u=18, v=19)
+  - drop[   10] |z|= 46.0  Δ=+3.221e-01  ν=13734.626000  σ=7.000e-03  tag=00tapetele  (u=20, v=21)
+📏 autoscale(robust): x1.000  (median(|z|)/0.6745)
+init χ²_red = 0.000
+iter 01: χ²_red = 0.000
+iter 02: χ²_red = 0.000
+iter 03: χ²_red = 0.000
+iter 04: χ²_red = 0.000
+iter 05: χ²_red = 0.000
+iter 06: χ²_red = 0.000
+iter 07: χ²_red = 0.000
+iter 08: χ²_red = 0.000
+iter 09: χ²_red = 0.000
+iter 10: χ²_red = 0.000
+iter 11: χ²_red = 0.000
+iter 12: χ²_red = 0.000
+iter 13: χ²_red = 0.000
+iter 14: χ²_red = 0.000
+iter 15: χ²_red = 0.000
+iter 16: χ²_red = 0.000
+iter 17: χ²_red = 0.000
+iter 18: χ²_red = 0.000
+iter 19: χ²_red = 0.000
+iter 20: χ²_red = 0.000
+✅ energies -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/bench/636_transitions_network_dedup_a0.33_z30_asrobust_cap30000_energies_marvel1.csv
+✅ reweighted network -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/bench/636_transitions_network_dedup_a0.33_z30_asrobust_cap30000_network_reweighted.txt
+
+---- MARVEL-1 run summary ----
+unique TRs = 1, levels = 2, dof = 1
+final χ²_red = 0.000 (target ≈ 1 per Eq. (11))
+uncertainty stats (cm^-1): e1_95 median=5.000e-03, e2_95 median=0.000e+00
+Reference energy fixed to 0 by construction.
+--------------------------------

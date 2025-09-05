@@ -1,0 +1,84 @@
+Levels: 6318, Transitions (unique): 13993
+Reference level id = 114, q = (0, 0, 0, 0, 0, 1, 'e')
+ worst-offender disabled (no zcut).
+📏 autoscale(tag-robust): factors (≥1):
+  83esro            x30000.00  (N=128)
+  82eshusava        x30000.00  (N=324)
+  15elsumi          x30000.00  (N=60)
+  78debagrli        x30000.00  (N=1)
+  cdsd              x30000.00  (N=44)
+  23licazhhu        x26980.16  (N=1)
+  80guelachv        x26124.41  (N=13)
+  84baro            x24959.68  (N=149)
+  85jolma           x23575.77  (N=446)
+  16bedesubr        x23023.72  (N=228)
+  86gura            x22196.13  (N=1)
+  14bojalyta        x17062.32  (N=208)
+  86esro            x13570.64  (N=291)
+  77sttocl          x13424.14  (N=527)
+  86essarova        x13065.70  (N=474)
+  85ribede          x12448.13  (N=1)
+  08pedelika        x12082.69  (N=824)
+  20kakaca          x11925.15  (N=35)
+  01miller          x9122.18  (N=368)
+  84ribe            x8346.97  (N=91)
+  12lykajalu        x8094.84  (N=31)
+  84ribedefe        x8003.21  (N=226)
+  10casomope        x7943.20  (N=2048)
+  06pekarope        x5547.33  (N=580)
+  16debesubr        x5424.48  (N=69)
+  14kakatape        x5340.11  (N=212)
+  08pepeca          x5168.35  (N=478)
+  04dimarope        x4901.55  (N=3413)
+  86ribede          x4391.89  (N=68)
+  18cekamoka        x4296.68  (N=45)
+  15bojalyta        x4282.09  (N=27)
+  09kasoca          x3700.37  (N=159)
+  78balidera        x3611.28  (N=81)
+  81pewemasi        x3473.14  (N=31)
+  18kasicemo        x2860.10  (N=196)
+  15pesosoly        x2737.79  (N=73)
+  05dicabeta        x2377.69  (N=197)
+  07pekarope        x2206.88  (N=415)
+  82barismra        x1920.83  (N=1023)
+  88bederife        x897.24  (N=31)
+  22mabopeso        x757.75  (N=20)
+  55frdi            x517.56  (N=1)
+  05galiceca        x330.49  (N=9)
+  12lulipali        x192.21  (N=168)
+  99cabateta        x179.42  (N=4)
+  05wapetali        x128.42  (N=1)
+  16vakomoka        x127.92  (N=6)
+  01weca            x 68.95  (N=102)
+  00tapetele        x 56.61  (N=65)
+📏 autoscale(robust): x1.000  (median(|z|)/0.6745)
+init χ²_red = 3.212
+iter 01: χ²_red = 33.301
+iter 02: χ²_red = 20.766
+iter 03: χ²_red = 14.037
+iter 04: χ²_red = 9.783
+iter 05: χ²_red = 2.365
+iter 06: χ²_red = 4.240
+iter 07: χ²_red = 2.962
+iter 08: χ²_red = 3.217
+iter 09: χ²_red = 2.255
+iter 10: χ²_red = 2.369
+iter 11: χ²_red = 1.626
+iter 12: χ²_red = 1.111
+iter 13: χ²_red = 1.453
+iter 14: χ²_red = 4.679
+iter 15: χ²_red = 3.756
+iter 16: χ²_red = 2.798
+iter 17: χ²_red = 2.207
+iter 18: χ²_red = 1.686
+iter 19: χ²_red = 1.083
+iter 20: χ²_red = 0.915
+✅ energies -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/bench/636_transitions_network_dedup_a0.1_zoff_astag_cap30000_energies_marvel1.csv
+✅ reweighted network -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/bench/636_transitions_network_dedup_a0.1_zoff_astag_cap30000_network_reweighted.txt
+
+---- MARVEL-1 run summary ----
+unique TRs = 13993, levels = 6318, dof = 7676
+final χ²_red = 0.915 (target ≈ 1 per Eq. (11))
+uncertainty stats (cm^-1): e1_95 median=6.318e+00, e2_95 median=6.043e+00
+Reference energy fixed to 0 by construction.
+--------------------------------

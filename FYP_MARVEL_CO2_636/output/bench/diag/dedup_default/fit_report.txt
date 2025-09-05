@@ -1,0 +1,5 @@
+lines (m) = 13993
+levels (n) = 6318
+dof = 7675
+chi2_red (recomputed) = 0.914964
+tails: N(|z|>2) = 495, N(|z|>3) = 349

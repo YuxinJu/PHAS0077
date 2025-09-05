@@ -1,0 +1,33 @@
+Levels: 6318, Transitions (unique): 13993
+Reference level id = 114, q = (0, 0, 0, 0, 0, 1, 'e')
+ worst-offender disabled (no zcut).
+init χ²_red = 13201687262.717
+iter 01: χ²_red = 468810.462
+iter 02: χ²_red = 33026.999
+iter 03: χ²_red = 6627.325
+iter 04: χ²_red = 4321.633
+iter 05: χ²_red = 25561.692
+iter 06: χ²_red = 30805.985
+iter 07: χ²_red = 3630.915
+iter 08: χ²_red = 2669.526
+iter 09: χ²_red = 1701.275
+iter 10: χ²_red = 1306.073
+iter 11: χ²_red = 720.575
+iter 12: χ²_red = 186.828
+iter 13: χ²_red = 25.811
+iter 14: χ²_red = 38.832
+iter 15: χ²_red = 32.328
+iter 16: χ²_red = 1478.454
+iter 17: χ²_red = 35.302
+iter 18: χ²_red = 135.367
+iter 19: χ²_red = 19768.018
+iter 20: χ²_red = 13.662
+✅ energies -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/bench/636_transitions_network_dedup_a0.1_zoff_asnone_cap20_energies_marvel1.csv
+✅ reweighted network -> /Users/juyuxin/Desktop/FYP_MARVEL_CO2_636/output/bench/636_transitions_network_dedup_a0.1_zoff_asnone_cap20_network_reweighted.txt
+
+---- MARVEL-1 run summary ----
+unique TRs = 13993, levels = 6318, dof = 7676
+final χ²_red = 13.662 (target ≈ 1 per Eq. (11))
+uncertainty stats (cm^-1): e1_95 median=1.897e-03, e2_95 median=7.013e-03
+Reference energy fixed to 0 by construction.
+--------------------------------
